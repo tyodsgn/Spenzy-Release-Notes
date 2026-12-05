@@ -1,3 +1,6 @@
 {
-  "announcements": []
+  "announcements": [],
+  "features": {
+    "ask_graphics": true
+  }
 }
