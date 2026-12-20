@@ -1,0 +1,299 @@
+{
+  "version": "1.5",
+  "date": "2026-12-31",
+  "color": "sysTeal",
+  "headline": "What's new in Spenzy",
+  "footerTitle": "Hey, Tyo here!",
+  "footerMessage": "If Spenzy helps you, a quick rating on the App Store would mean a lot. It keeps me going and helps me keep improving Spenzy.\n\nThanks for using it, and see you in the next one!",
+  "sections": [
+    {
+      "title": "Meet Zing, your money buddy",
+      "description": "Ask Zing anything about your money and it answers from your own numbers, with a chart when it helps. Record a purchase by typing it, or send a receipt, screenshot or PDF. Free with 15 messages a week.",
+      "images": [
+        "images/1.5/rn-zing-hello.webp",
+        "images/1.5/rn-zing-chat.webp",
+        "images/1.5/rn-zing-record.webp"
+      ]
+    },
+    {
+      "title": "Spaces: track money together",
+      "description": "Make a space with your partner, family or friends. Everyone adds to it, and Activity shows who added, changed or commented on what. Use a Split bill space for trips and shared houses, and Spenzy works out who owes whom. People you invite join free.",
+      "images": [
+        "images/1.5/rn-space-home.webp",
+        "images/1.5/rn-space-activity.webp",
+        "images/1.5/rn-split-space.webp"
+      ]
+    },
+    {
+      "title": "Pick your home",
+      "description": "Choose Simple, Advanced or Split bill. Advanced opens on your month at a glance, with cards you can reorder in Settings.",
+      "images": [
+        "images/1.5/rn-home-mode.webp",
+        "images/1.5/rn-home-advanced.webp"
+      ]
+    },
+    {
+      "title": "Your week, recapped",
+      "description": "Every week, a short story of where your money went, with a chat to ask about it. Part of Spenzy Pro.",
+      "images": [
+        "images/1.5/rn-recap.webp",
+        "images/1.5/rn-recap-categories.webp"
+      ]
+    },
+    {
+      "title": "Budgets that fit how you spend",
+      "description": "Set one total and split it across categories, see what you can spend each day, and start from a budget based on what you usually spend.",
+      "images": [
+        "images/1.5/rn-budget.webp"
+      ]
+    },
+    {
+      "title": "Split bills, settled",
+      "description": "Mark friends as paid, see who owes what across all your bills, open a friend's page with every split you share, and export a split as a PDF.",
+      "images": [
+        "images/1.5/rn-split-friend.webp",
+        "images/1.5/rn-split-list.webp",
+        "images/1.5/rn-split-paid.webp"
+      ]
+    },
+    {
+      "title": "Your data, on your iCloud",
+      "description": "Spenzy now keeps your transactions, wallets and budgets in sync on your own iCloud. Set up a new phone and everything comes back.",
+      "images": [
+        "images/1.5/rn-icloud-restore.webp"
+      ]
+    },
+    {
+      "title": "Design your wallet cards",
+      "description": "Give each wallet its own look: pick a style and colour, or use your own photo, edge to edge. Your designs follow you to your other devices.",
+      "images": [
+        "images/1.5/rn-wallet-design.webp",
+        "images/1.5/rn-wallet-cards.webp"
+      ]
+    },
+    {
+      "title": "Spending Map",
+      "description": "See every place you spent, pinned on a map. In a space, filter by person to see where each of you spends. Part of Spenzy Pro.",
+      "images": [
+        "images/1.5/rn-spending-map.webp",
+        "images/1.5/rn-map-place.webp",
+        "images/1.5/rn-map-space.webp"
+      ]
+    },
+    {
+      "title": "Spenzy Pro",
+      "description": "Spenzy stays free for everyday tracking. Pro lets you create spaces and adds the weekly recap, the Spending Map, and 10 times more Zing messages and AI scans. Try it free for 7 days."
+    },
+    {
+      "title": "Fixes & Improvements",
+      "items": [
+        "A new welcome when you first open Spenzy.",
+        "Scrub through your net worth over time.",
+        "Screens fit better on iPhones without a notch, like iPhone SE.",
+        "Fixed a crash after changing the month and switching tabs in Insights.",
+        "Fixed deleted transactions sometimes coming back on iOS 17."
+      ],
+      "images": [
+        "images/1.5/rn-net-worth.webp"
+      ]
+    }
+  ],
+  "localizations": {
+    "id": {
+      "headline": "Yang baru di Spenzy",
+      "footerTitle": "Hai, Tyo di sini!",
+      "footerMessage": "Kalau Spenzy ngebantu kamu, kasih rating sebentar di App Store ya. Itu bikin aku semangat buat terus ngembangin Spenzy.\n\nMakasih udah pakai, sampai jumpa di update berikutnya!",
+      "sections": [
+        {
+          "title": "Kenalan sama Zing, teman finansialmu",
+          "description": "Tanya apa aja soal uangmu ke Zing, dan dia jawab pakai angka-angkamu sendiri, lengkap dengan grafik kalau perlu. Catat pengeluaran cukup dengan ngetik, atau kirim struk, screenshot, atau PDF. Gratis 15 pesan per minggu.",
+          "images": [
+            "images/1.5/id/rn-zing-hello.webp",
+            "images/1.5/id/rn-zing-chat.webp",
+            "images/1.5/id/rn-zing-record.webp"
+          ]
+        },
+        {
+          "title": "Ruang: atur uang bareng-bareng",
+          "description": "Bikin ruang bareng pasangan, keluarga, atau teman. Semua bisa nambah transaksi, dan Aktivitas nunjukin siapa yang nambah, ngubah, atau komentar. Pakai ruang Patungan buat liburan atau kos bareng, dan Spenzy yang ngitung siapa utang ke siapa. Yang kamu undang gabung gratis.",
+          "images": [
+            "images/1.5/id/rn-space-home.webp",
+            "images/1.5/id/rn-space-activity.webp",
+            "images/1.5/id/rn-split-space.webp"
+          ]
+        },
+        {
+          "title": "Pilih tampilan berandamu",
+          "description": "Pilih Simpel, Lengkap, atau Patungan. Lengkap langsung nunjukin ringkasan bulanmu, dengan kartu yang bisa kamu atur urutannya di Pengaturan.",
+          "images": [
+            "images/1.5/id/rn-home-mode.webp",
+            "images/1.5/id/rn-home-advanced.webp"
+          ]
+        },
+        {
+          "title": "Rekap mingguanmu",
+          "description": "Tiap minggu, cerita singkat ke mana aja uangmu pergi, plus chat buat nanya soal itu. Bagian dari Spenzy Pro.",
+          "images": [
+            "images/1.5/id/rn-recap.webp",
+            "images/1.5/id/rn-recap-categories.webp"
+          ]
+        },
+        {
+          "title": "Anggaran yang pas sama kebiasaanmu",
+          "description": "Tentukan satu total lalu bagi ke kategori, lihat berapa yang bisa kamu pakai tiap hari, dan mulai dari anggaran sesuai pengeluaranmu biasanya.",
+          "images": [
+            "images/1.5/id/rn-budget.webp"
+          ]
+        },
+        {
+          "title": "Patungan jadi beres",
+          "description": "Tandai teman yang udah bayar, lihat siapa utang berapa di semua tagihan, buka halaman teman dengan semua patungan kalian, dan ekspor patungan jadi PDF.",
+          "images": [
+            "images/1.5/id/rn-split-friend.webp",
+            "images/1.5/id/rn-split-list.webp",
+            "images/1.5/id/rn-split-paid.webp"
+          ]
+        },
+        {
+          "title": "Datamu, di iCloud-mu",
+          "description": "Spenzy sekarang menyinkronkan transaksi, dompet, dan anggaranmu di iCloud milikmu sendiri. Pas ganti HP, semuanya balik lagi.",
+          "images": [
+            "images/1.5/id/rn-icloud-restore.webp"
+          ]
+        },
+        {
+          "title": "Desain kartu dompetmu",
+          "description": "Kasih tiap dompet tampilannya sendiri: pilih gaya dan warna, atau pakai fotomu sendiri sampai ke pinggir. Desainmu ikut ke perangkatmu yang lain.",
+          "images": [
+            "images/1.5/id/rn-wallet-design.webp",
+            "images/1.5/id/rn-wallet-cards.webp"
+          ]
+        },
+        {
+          "title": "Peta Pengeluaran",
+          "description": "Lihat semua tempat kamu belanja, ditandai di peta. Di ruang bersama, saring per orang buat lihat di mana masing-masing belanja. Bagian dari Spenzy Pro.",
+          "images": [
+            "images/1.5/id/rn-spending-map.webp",
+            "images/1.5/id/rn-map-place.webp",
+            "images/1.5/id/rn-map-space.webp"
+          ]
+        },
+        {
+          "title": "Spenzy Pro",
+          "description": "Spenzy tetap gratis buat nyatat sehari-hari. Pro bikin kamu bisa bikin ruang, plus rekap mingguan, Peta Pengeluaran, dan 10 kali lebih banyak pesan ke Zing dan scan AI. Coba gratis 7 hari."
+        },
+        {
+          "title": "Perbaikan & Peningkatan",
+          "items": [
+            "Tampilan sambutan baru pas pertama buka Spenzy.",
+            "Geser buat lihat aset bersihmu dari waktu ke waktu.",
+            "Layar lebih pas di iPhone tanpa notch, kayak iPhone SE.",
+            "Aplikasi nggak lagi crash setelah ganti bulan dan pindah tab di Analisis.",
+            "Transaksi yang dihapus nggak lagi kadang muncul lagi di iOS 17."
+          ],
+          "images": [
+            "images/1.5/id/rn-net-worth.webp"
+          ]
+        }
+      ]
+    },
+    "es": {
+      "headline": "Novedades de Spenzy",
+      "footerTitle": "¡Hola, soy Tyo!",
+      "footerMessage": "Si Spenzy te ayuda, una calificación rápida en el App Store significaría mucho. Me motiva a seguir mejorando Spenzy.\n\n¡Gracias por usarlo y nos vemos en la próxima!",
+      "sections": [
+        {
+          "title": "Conoce a Zing, tu compañero de finanzas",
+          "description": "Pregúntale a Zing lo que quieras sobre tu dinero y te responde con tus propios números, con un gráfico cuando ayuda. Registra una compra escribiéndola, o envía un recibo, una captura o un PDF. Gratis con 15 mensajes a la semana.",
+          "images": [
+            "images/1.5/es/rn-zing-hello.webp",
+            "images/1.5/es/rn-zing-chat.webp",
+            "images/1.5/es/rn-zing-record.webp"
+          ]
+        },
+        {
+          "title": "Espacios: lleva el dinero en compañía",
+          "description": "Crea un espacio con tu pareja, familia o amigos. Todos pueden añadir, y Actividad muestra quién añadió, cambió o comentó qué. Usa un espacio para dividir cuentas en viajes y casas compartidas, y Spenzy calcula quién le debe a quién. Quienes invites se unen gratis.",
+          "images": [
+            "images/1.5/es/rn-space-home.webp",
+            "images/1.5/es/rn-space-activity.webp",
+            "images/1.5/es/rn-split-space.webp"
+          ]
+        },
+        {
+          "title": "Elige tu inicio",
+          "description": "Elige Simple, Avanzado o Dividir cuenta. Avanzado abre con tu mes de un vistazo, con tarjetas que puedes reordenar en Ajustes.",
+          "images": [
+            "images/1.5/es/rn-home-mode.webp",
+            "images/1.5/es/rn-home-advanced.webp"
+          ]
+        },
+        {
+          "title": "Tu semana, resumida",
+          "description": "Cada semana, una historia corta de en qué se fue tu dinero, con un chat para preguntar al respecto. Parte de Spenzy Pro.",
+          "images": [
+            "images/1.5/es/rn-recap.webp",
+            "images/1.5/es/rn-recap-categories.webp"
+          ]
+        },
+        {
+          "title": "Presupuestos a tu medida",
+          "description": "Pon un total y repártelo entre categorías, ve cuánto puedes gastar cada día, y empieza con un presupuesto basado en lo que sueles gastar.",
+          "images": [
+            "images/1.5/es/rn-budget.webp"
+          ]
+        },
+        {
+          "title": "Cuentas divididas, saldadas",
+          "description": "Marca a tus amigos como pagados, ve quién debe qué en todas tus cuentas, abre la página de un amigo con todo lo que comparten, y exporta una cuenta dividida como PDF.",
+          "images": [
+            "images/1.5/es/rn-split-friend.webp",
+            "images/1.5/es/rn-split-list.webp",
+            "images/1.5/es/rn-split-paid.webp"
+          ]
+        },
+        {
+          "title": "Tus datos, en tu iCloud",
+          "description": "Spenzy ahora sincroniza tus transacciones, billeteras y presupuestos en tu propio iCloud. Configura un teléfono nuevo y todo vuelve.",
+          "images": [
+            "images/1.5/es/rn-icloud-restore.webp"
+          ]
+        },
+        {
+          "title": "Diseña tus tarjetas de billetera",
+          "description": "Dale a cada billetera su propio estilo: elige un diseño y un color, o usa tu propia foto de borde a borde. Tus diseños te siguen a tus otros dispositivos.",
+          "images": [
+            "images/1.5/es/rn-wallet-design.webp",
+            "images/1.5/es/rn-wallet-cards.webp"
+          ]
+        },
+        {
+          "title": "Mapa de gastos",
+          "description": "Ve cada lugar donde gastaste, marcado en un mapa. En un espacio, filtra por persona para ver dónde gasta cada uno. Parte de Spenzy Pro.",
+          "images": [
+            "images/1.5/es/rn-spending-map.webp",
+            "images/1.5/es/rn-map-place.webp",
+            "images/1.5/es/rn-map-space.webp"
+          ]
+        },
+        {
+          "title": "Spenzy Pro",
+          "description": "Spenzy sigue siendo gratis para el día a día. Pro te deja crear espacios y añade el resumen semanal, el Mapa de gastos, y 10 veces más mensajes con Zing y escaneos con IA. Pruébalo gratis 7 días."
+        },
+        {
+          "title": "Correcciones y mejoras",
+          "items": [
+            "Una nueva bienvenida al abrir Spenzy por primera vez.",
+            "Recorre tu patrimonio neto a lo largo del tiempo.",
+            "Las pantallas se ajustan mejor en iPhone sin notch, como el iPhone SE.",
+            "Corregido un cierre tras cambiar de mes y de pestaña en Análisis.",
+            "Las transacciones eliminadas ya no reaparecen a veces en iOS 17."
+          ],
+          "images": [
+            "images/1.5/es/rn-net-worth.webp"
+          ]
+        }
+      ]
+    }
+  }
+}
