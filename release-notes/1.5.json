@@ -33,8 +33,8 @@
       ]
     },
     {
-      "title": "Budgets that fit how you spend",
-      "description": "Set one total and split it across categories, see what you can spend each day, and start from a budget based on what you usually spend.",
+      "title": "A new Budget page",
+      "description": "A redesigned Budget tab that helps you stay on track. See how much is left this month, what you can spend each day, and which budgets need a closer look.",
       "images": [
         "images/1.5/rn-budget.webp"
       ]
@@ -74,7 +74,10 @@
     },
     {
       "title": "Spenzy Pro",
-      "description": "Spenzy stays free for everyday tracking. Pro lets you create spaces and adds the weekly recap, the Spending Map, and 10 times more Zing messages and AI scans. Try it free for 7 days."
+      "description": "Spenzy stays free for everyday tracking. Pro lets you create spaces and adds the weekly recap, the Spending Map, and 10 times more Zing messages and AI scans. Try it free for 7 days.",
+      "images": [
+        "images/1.5/rn-pro-welcome.webp"
+      ]
     },
     {
       "title": "Fixes & Improvements",
@@ -123,8 +126,8 @@
           ]
         },
         {
-          "title": "Anggaran yang pas sama kebiasaanmu",
-          "description": "Tentukan satu total lalu bagi ke kategori, lihat berapa yang bisa kamu pakai tiap hari, dan mulai dari anggaran sesuai pengeluaranmu biasanya.",
+          "title": "Halaman Anggaran yang baru",
+          "description": "Tab Anggaran yang didesain ulang biar kamu lebih gampang tetap sesuai rencana. Lihat sisa anggaran bulan ini, berapa yang bisa dipakai tiap hari, dan anggaran mana yang perlu diperhatikan.",
           "images": [
             "images/1.5/id/rn-budget.webp"
           ]
@@ -164,7 +167,10 @@
         },
         {
           "title": "Spenzy Pro",
-          "description": "Spenzy tetap gratis buat nyatat sehari-hari. Pro bikin kamu bisa bikin ruang, plus rekap mingguan, Peta Pengeluaran, dan 10 kali lebih banyak pesan ke Zing dan scan AI. Coba gratis 7 hari."
+          "description": "Spenzy tetap gratis buat nyatat sehari-hari. Pro bikin kamu bisa bikin ruang, plus rekap mingguan, Peta Pengeluaran, dan 10 kali lebih banyak pesan ke Zing dan scan AI. Coba gratis 7 hari.",
+          "images": [
+            "images/1.5/id/rn-pro-welcome.webp"
+          ]
         },
         {
           "title": "Perbaikan & Peningkatan",
@@ -213,8 +219,8 @@
           ]
         },
         {
-          "title": "Presupuestos a tu medida",
-          "description": "Pon un total y repártelo entre categorías, ve cuánto puedes gastar cada día, y empieza con un presupuesto basado en lo que sueles gastar.",
+          "title": "Una nueva página de Presupuesto",
+          "description": "Una pestaña Presupuesto rediseñada que te ayuda a ir según lo previsto. Mira cuánto te queda este mes, cuánto puedes gastar cada día y qué presupuestos necesitan más atención.",
           "images": [
             "images/1.5/es/rn-budget.webp"
           ]
@@ -254,7 +260,10 @@
         },
         {
           "title": "Spenzy Pro",
-          "description": "Spenzy sigue siendo gratis para el día a día. Pro te deja crear espacios y añade el resumen semanal, el Mapa de gastos, y 10 veces más mensajes con Zing y escaneos con IA. Pruébalo gratis 7 días."
+          "description": "Spenzy sigue siendo gratis para el día a día. Pro te deja crear espacios y añade el resumen semanal, el Mapa de gastos, y 10 veces más mensajes con Zing y escaneos con IA. Pruébalo gratis 7 días.",
+          "images": [
+            "images/1.5/es/rn-pro-welcome.webp"
+          ]
         },
         {
           "title": "Correcciones y mejoras",
