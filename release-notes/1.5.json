@@ -8,7 +8,7 @@
   "sections": [
     {
       "title": "Meet Zing, your money buddy",
-      "description": "Ask Zing anything about your money and it answers from your own numbers, with a chart when it helps. Record a purchase by typing it, or send a receipt, screenshot or PDF. Free with 15 messages a week.",
+      "description": "Ask Zing anything about your money and it answers from your own numbers. Record a purchase by typing it, or send a receipt, screenshot or PDF.",
       "images": [
         "images/1.5/rn-zing-hello.webp",
         "images/1.5/rn-zing-chat.webp",
@@ -17,7 +17,7 @@
     },
     {
       "title": "Spaces: track money together",
-      "description": "Make a space with your partner, family or friends. Everyone adds to it, and Activity shows who added, changed or commented on what. Use a Split bill space for trips and shared houses, and Spenzy works out who owes whom. People you invite join free.",
+      "description": "Make a space with your partner, family or friends. Everyone adds to it, and Activity shows who added. Use a Split bill space for trips and shared houses, and Spenzy works out who owes whom.",
       "images": [
         "images/1.5/rn-space-profile.webp",
         "images/1.5/rn-space-activity.webp",
@@ -26,7 +26,7 @@
     },
     {
       "title": "Your week, recapped",
-      "description": "Every week, a short story of where your money went, with a chat to ask about it. Part of Spenzy Pro.",
+      "description": "Every week, a short story of where your money went, with a chat to ask about it.",
       "images": [
         "images/1.5/rn-recap.webp",
         "images/1.5/rn-recap-categories.webp"
@@ -65,7 +65,7 @@
     },
     {
       "title": "Spending Map",
-      "description": "See every place you spent, pinned on a map. In a space, filter by person to see where each of you spends. Part of Spenzy Pro.",
+      "description": "See every place you spent, pinned on a map.",
       "images": [
         "images/1.5/rn-spending-map.webp",
         "images/1.5/rn-map-place.webp",
@@ -101,7 +101,7 @@
       "sections": [
         {
           "title": "Kenalan sama Zing, teman finansialmu",
-          "description": "Tanya apa aja soal uangmu ke Zing, dan dia jawab pakai angka-angkamu sendiri, lengkap dengan grafik kalau perlu. Catat pengeluaran cukup dengan ngetik, atau kirim struk, screenshot, atau PDF. Gratis 15 pesan per minggu.",
+          "description": "Tanya apa aja soal uangmu ke Zing, dan dia jawab pakai angka-angkamu sendiri. Catat pengeluaran cukup dengan ngetik, atau kirim struk, screenshot, atau PDF.",
           "images": [
             "images/1.5/id/rn-zing-hello.webp",
             "images/1.5/id/rn-zing-chat.webp",
@@ -110,7 +110,7 @@
         },
         {
           "title": "Ruang: atur uang bareng-bareng",
-          "description": "Bikin ruang bareng pasangan, keluarga, atau teman. Semua bisa nambah transaksi, dan Aktivitas nunjukin siapa yang nambah, ngubah, atau komentar. Pakai ruang Patungan buat liburan atau kos bareng, dan Spenzy yang ngitung siapa utang ke siapa. Yang kamu undang gabung gratis.",
+          "description": "Bikin ruang bareng pasangan, keluarga, atau teman. Semua bisa nambah transaksi, dan Aktivitas nunjukin siapa yang nambah. Pakai ruang Patungan buat liburan atau kos bareng, dan Spenzy yang ngitung siapa utang ke siapa.",
           "images": [
             "images/1.5/id/rn-space-profile.webp",
             "images/1.5/id/rn-space-activity.webp",
@@ -119,7 +119,7 @@
         },
         {
           "title": "Rekap mingguanmu",
-          "description": "Tiap minggu, cerita singkat ke mana aja uangmu pergi, plus chat buat nanya soal itu. Bagian dari Spenzy Pro.",
+          "description": "Tiap minggu, cerita singkat ke mana aja uangmu pergi, plus chat buat nanya soal itu.",
           "images": [
             "images/1.5/id/rn-recap.webp",
             "images/1.5/id/rn-recap-categories.webp"
@@ -158,7 +158,7 @@
         },
         {
           "title": "Peta Pengeluaran",
-          "description": "Lihat semua tempat kamu belanja, ditandai di peta. Di ruang bersama, saring per orang buat lihat di mana masing-masing belanja. Bagian dari Spenzy Pro.",
+          "description": "Lihat semua tempat kamu belanja, ditandai di peta.",
           "images": [
             "images/1.5/id/rn-spending-map.webp",
             "images/1.5/id/rn-map-place.webp",
@@ -194,7 +194,7 @@
       "sections": [
         {
           "title": "Conoce a Zing, tu compañero de finanzas",
-          "description": "Pregúntale a Zing lo que quieras sobre tu dinero y te responde con tus propios números, con un gráfico cuando ayuda. Registra una compra escribiéndola, o envía un recibo, una captura o un PDF. Gratis con 15 mensajes a la semana.",
+          "description": "Pregúntale a Zing lo que quieras sobre tu dinero y te responde con tus propios números. Registra una compra escribiéndola, o envía un recibo, una captura o un PDF.",
           "images": [
             "images/1.5/es/rn-zing-hello.webp",
             "images/1.5/es/rn-zing-chat.webp",
@@ -203,7 +203,7 @@
         },
         {
           "title": "Espacios: lleva el dinero en compañía",
-          "description": "Crea un espacio con tu pareja, familia o amigos. Todos pueden añadir, y Actividad muestra quién añadió, cambió o comentó qué. Usa un espacio para dividir cuentas en viajes y casas compartidas, y Spenzy calcula quién le debe a quién. Quienes invites se unen gratis.",
+          "description": "Crea un espacio con tu pareja, familia o amigos. Todos pueden añadir, y Actividad muestra quién añadió. Usa un espacio para dividir cuentas en viajes y casas compartidas, y Spenzy calcula quién le debe a quién.",
           "images": [
             "images/1.5/es/rn-space-profile.webp",
             "images/1.5/es/rn-space-activity.webp",
@@ -212,7 +212,7 @@
         },
         {
           "title": "Tu semana, resumida",
-          "description": "Cada semana, una historia corta de en qué se fue tu dinero, con un chat para preguntar al respecto. Parte de Spenzy Pro.",
+          "description": "Cada semana, una historia corta de en qué se fue tu dinero, con un chat para preguntar al respecto.",
           "images": [
             "images/1.5/es/rn-recap.webp",
             "images/1.5/es/rn-recap-categories.webp"
@@ -251,7 +251,7 @@
         },
         {
           "title": "Mapa de gastos",
-          "description": "Ve cada lugar donde gastaste, marcado en un mapa. En un espacio, filtra por persona para ver dónde gasta cada uno. Parte de Spenzy Pro.",
+          "description": "Ve cada lugar donde gastaste, marcado en un mapa.",
           "images": [
             "images/1.5/es/rn-spending-map.webp",
             "images/1.5/es/rn-map-place.webp",
