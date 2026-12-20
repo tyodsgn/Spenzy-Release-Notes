@@ -19,17 +19,9 @@
       "title": "Spaces: track money together",
       "description": "Make a space with your partner, family or friends. Everyone adds to it, and Activity shows who added, changed or commented on what. Use a Split bill space for trips and shared houses, and Spenzy works out who owes whom. People you invite join free.",
       "images": [
-        "images/1.5/rn-space-home.webp",
+        "images/1.5/rn-space-profile.webp",
         "images/1.5/rn-space-activity.webp",
         "images/1.5/rn-split-space.webp"
-      ]
-    },
-    {
-      "title": "Pick your home",
-      "description": "Choose Simple, Advanced or Split bill. Advanced opens on your month at a glance, with cards you can reorder in Settings.",
-      "images": [
-        "images/1.5/rn-home-mode.webp",
-        "images/1.5/rn-home-advanced.webp"
       ]
     },
     {
@@ -67,8 +59,8 @@
       "title": "Design your wallet cards",
       "description": "Give each wallet its own look: pick a style and colour, or use your own photo, edge to edge. Your designs follow you to your other devices.",
       "images": [
-        "images/1.5/rn-wallet-design.webp",
-        "images/1.5/rn-wallet-cards.webp"
+        "images/1.5/rn-wallet-cards.webp",
+        "images/1.5/rn-wallet-design.webp"
       ]
     },
     {
@@ -117,17 +109,9 @@
           "title": "Ruang: atur uang bareng-bareng",
           "description": "Bikin ruang bareng pasangan, keluarga, atau teman. Semua bisa nambah transaksi, dan Aktivitas nunjukin siapa yang nambah, ngubah, atau komentar. Pakai ruang Patungan buat liburan atau kos bareng, dan Spenzy yang ngitung siapa utang ke siapa. Yang kamu undang gabung gratis.",
           "images": [
-            "images/1.5/id/rn-space-home.webp",
+            "images/1.5/id/rn-space-profile.webp",
             "images/1.5/id/rn-space-activity.webp",
             "images/1.5/id/rn-split-space.webp"
-          ]
-        },
-        {
-          "title": "Pilih tampilan berandamu",
-          "description": "Pilih Simpel, Lengkap, atau Patungan. Lengkap langsung nunjukin ringkasan bulanmu, dengan kartu yang bisa kamu atur urutannya di Pengaturan.",
-          "images": [
-            "images/1.5/id/rn-home-mode.webp",
-            "images/1.5/id/rn-home-advanced.webp"
           ]
         },
         {
@@ -165,8 +149,8 @@
           "title": "Desain kartu dompetmu",
           "description": "Kasih tiap dompet tampilannya sendiri: pilih gaya dan warna, atau pakai fotomu sendiri sampai ke pinggir. Desainmu ikut ke perangkatmu yang lain.",
           "images": [
-            "images/1.5/id/rn-wallet-design.webp",
-            "images/1.5/id/rn-wallet-cards.webp"
+            "images/1.5/id/rn-wallet-cards.webp",
+            "images/1.5/id/rn-wallet-design.webp"
           ]
         },
         {
@@ -215,17 +199,9 @@
           "title": "Espacios: lleva el dinero en compañía",
           "description": "Crea un espacio con tu pareja, familia o amigos. Todos pueden añadir, y Actividad muestra quién añadió, cambió o comentó qué. Usa un espacio para dividir cuentas en viajes y casas compartidas, y Spenzy calcula quién le debe a quién. Quienes invites se unen gratis.",
           "images": [
-            "images/1.5/es/rn-space-home.webp",
+            "images/1.5/es/rn-space-profile.webp",
             "images/1.5/es/rn-space-activity.webp",
             "images/1.5/es/rn-split-space.webp"
-          ]
-        },
-        {
-          "title": "Elige tu inicio",
-          "description": "Elige Simple, Avanzado o Dividir cuenta. Avanzado abre con tu mes de un vistazo, con tarjetas que puedes reordenar en Ajustes.",
-          "images": [
-            "images/1.5/es/rn-home-mode.webp",
-            "images/1.5/es/rn-home-advanced.webp"
           ]
         },
         {
@@ -263,8 +239,8 @@
           "title": "Diseña tus tarjetas de billetera",
           "description": "Dale a cada billetera su propio estilo: elige un diseño y un color, o usa tu propia foto de borde a borde. Tus diseños te siguen a tus otros dispositivos.",
           "images": [
-            "images/1.5/es/rn-wallet-design.webp",
-            "images/1.5/es/rn-wallet-cards.webp"
+            "images/1.5/es/rn-wallet-cards.webp",
+            "images/1.5/es/rn-wallet-design.webp"
           ]
         },
         {
